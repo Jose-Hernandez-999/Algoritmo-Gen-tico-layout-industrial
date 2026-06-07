@@ -1,0 +1,9 @@
+largo_produccion = 30
+largo_restaurante = 14
+distancia_instalaciones = 43
+relacion_aspecto_maxima = 4
+probabilidad_swap_produccion = 0.2
+probabilidad_flip_produccion = 0.5
+probabilidad_swap_restaurante = 0.2
+probabilidad_flip_restaurante = 0.3
+max_generaciones = 300
